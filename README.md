@@ -50,5 +50,5 @@
 ## 📫 **Let's Connect!**
 - **Portfolio:** [abhamahato.in](https://abhamahato.in) 🌐
 - **LinkedIn:** [linkedin.com/in/abha-mahato](https://linkedin.com/in/abha-mahato) 💼
-- **Twitter:** [@abha_mahato](https://twitter.com/abha_mahato) 🐦
+- **Twitter:** [@abha_mahato](https://x.com/CHIKA0411_) 🐦
 - **Email:** abhamahato2026@gmail.com 📧
